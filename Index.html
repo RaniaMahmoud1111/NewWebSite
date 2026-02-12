@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feature Section</title>
+
+<!-- Font Awesome Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f4f6f9;
+    }
+
+    .features-section {
+        padding: 60px 20px;
+        text-align: center;
+        max-width: 1200px;
+        margin: auto;
+    }
+
+    .features-section h2 {
+        font-size: 32px;
+        margin-bottom: 40px;
+        color: #333;
+    }
+
+    .features-container {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+    }
+
+    .feature-box {
+        background: #ffffff;
+        padding: 30px 20px;
+        border-radius: 12px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+        transition: 0.3s ease;
+    }
+
+    .feature-box:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 12px 25px rgba(0,0,0,0.08);
+    }
+
+    .feature-box i {
+        font-size: 40px;
+        color: #4f46e5;
+        margin-bottom: 20px;
+    }
+
+    .feature-box h3 {
+        font-size: 20px;
+        margin-bottom: 15px;
+        color: #222;
+    }
+
+    .feature-box p {
+        font-size: 15px;
+        color: #666;
+        line-height: 1.6;
+    }
+
+    /* Responsive */
+    @media (max-width: 992px) {
+        .features-container {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+
+    @media (max-width: 600px) {
+        .features-container {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<section class="features-section">
+    <h2>Our Features</h2>
+
+    <div class="features-container">
+        
+        <div class="feature-box">
+            <i class="fas fa-rocket"></i>
+            <h3>Fast Performance</h3>
+            <p>Optimized code structure ensures lightning-fast loading and smooth user experience.</p>
+        </div>
+
+        <div class="feature-box">
+            <i class="fas fa-mobile-alt"></i>
+            <h3>Responsive Design</h3>
+            <p>Fully responsive layout that works perfectly across mobile, tablet, and desktop devices.</p>
+        </div>
+
+        <div class="feature-box">
+            <i class="fas fa-shield-alt"></i>
+            <h3>Secure & Reliable</h3>
+            <p>Built with clean and secure coding practices to ensure reliability and stability.</p>
+        </div>
+
+    </div>
+</section>
+
+</body>
+</html>
